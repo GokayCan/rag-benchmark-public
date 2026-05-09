@@ -1,0 +1,19 @@
+Başlık: Isten Ayrilis Sureci Yonetimi
+Kategori: insan_kaynaklari
+Kaynak: IK-PRO-014
+---
+
+Madde 1 - Amac
+Bu dokuman Isten Ayrilis Sureci Yonetimi kapsaminda uygulanacak surec ve sorumluluklari tanimlar.
+
+Madde 2 - Onay ve Uygulama
+Isten Ayrilis Sureci Yonetimi kapsamindaki talepler en gec 8 saat icinde onaylanir. Uygulama kayitlari merkezi surec yonetim sisteminde tutulur.
+
+Madde 3 - Gozden Gecirme
+Surec performansi 90 gunde bir gozden gecirilir. Gerekli guncellemeler ilgili birim yoneticisi tarafindan yururluge alinir.
+
+Madde 4 - Saklama ve Uyum
+Isten Ayrilis Sureci Yonetimi kapsaminda uretilen kayitlar en az 36 ay saklanir. Uyum bulgulari ceyrek donem raporlarinda ust yonetime sunulur.
+
+Madde 5 - Egitim ve Iletisim
+Surecte gorevli personele yilda en az 10 saat egitim verilir. Guncel prosedur degisiklikleri duyuru kanallari uzerinden paylasilir.

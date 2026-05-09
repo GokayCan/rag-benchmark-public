@@ -1,0 +1,19 @@
+Başlık: Kalite Kontrol ve Süreç İyileştirme Prosedürü
+Kategori: is_surecleri
+Kaynak: IS-PRO-002
+---
+
+Madde 1 - Amaç
+Bu prosedür, üretim ve hizmet süreçlerinde kalite standartlarının sağlanması ve sürekli iyileştirme kültürünün oluşturulması amacıyla hazırlanmıştır. ISO 9001:2015 standardı referans alınmıştır.
+
+Madde 2 - Kalite Kontrol Noktaları
+Her süreçte en az üç kritik kontrol noktası tanımlanmıştır. Giriş kontrolü ham madde ve malzemelerin spesifikasyonlara uygunluğunu denetler. Proses kontrolü üretim aşamalarında ara kontroller yapar. Çıkış kontrolü nihai ürünün müşteri gereksinimlerini karşıladığını doğrular.
+
+Madde 3 - Uygunsuzluk Yönetimi
+Tespit edilen uygunsuzluklar üç seviyede sınıflandırılır. Kritik uygunsuzluklar ürünün kullanım güvenliğini etkiler ve derhal üretim durdurulur. Büyük uygunsuzluklar ürün işlevselliğini etkiler ve düzeltici faaliyet başlatılır. Küçük uygunsuzluklar kozmetik niteliktedir ve kayıt altına alınır.
+
+Madde 4 - Sürekli İyileştirme
+PDCA döngüsü tüm süreçlerde uygulanır. Planla aşamasında iyileştirme fırsatları belirlenir. Uygula aşamasında pilot uygulama yapılır. Kontrol et aşamasında sonuçlar ölçülür. Önlem al aşamasında başarılı uygulamalar standartlaştırılır. Her departman yılda en az dört iyileştirme projesi yürütür.
+
+Madde 5 - İç Denetim
+İç kalite denetimleri yılda iki kez gerçekleştirilir. Denetim ekibi farklı departmanlardan yetkili denetçilerden oluşur. Denetim bulguları yönetim gözden geçirme toplantısında değerlendirilir. Düzeltici faaliyetlerin etkinliği takip denetimleri ile doğrulanır.

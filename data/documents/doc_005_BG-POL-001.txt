@@ -1,0 +1,19 @@
+Başlık: Bilgi Güvenliği Yönetim Sistemi Politikası
+Kategori: bilgi_guvenligi
+Kaynak: BG-POL-001
+---
+
+Madde 1 - Amaç
+Bu politika, şirketin bilgi varlıklarının gizlilik, bütünlük ve erişilebilirlik ilkeleri doğrultusunda korunmasını sağlamak amacıyla hazırlanmıştır. ISO 27001:2022 standardı referans alınmıştır.
+
+Madde 2 - Bilgi Sınıflandırması
+Şirket bilgileri dört seviyede sınıflandırılır. Çok gizli seviye yönetim kurulu kararları, finansal veriler ve stratejik planları kapsar. Gizli seviye müşteri bilgileri, sözleşmeler ve teknik dokümantasyonu kapsar. Kurum içi seviye iç yazışmalar ve prosedürleri kapsar. Genel seviye kamuya açık bilgileri kapsar.
+
+Madde 3 - Erişim Kontrolü
+Bilgi varlıklarına erişim en az yetki ilkesine göre düzenlenir. Her kullanıcıya yalnızca görevini yerine getirmesi için gerekli minimum erişim hakları verilir. Erişim hakları üç ayda bir gözden geçirilir. Ayrılan personelin erişim hakları aynı gün içinde iptal edilir.
+
+Madde 4 - Parola Politikası
+Parolalar en az on iki karakter uzunluğunda olmalıdır. Büyük harf, küçük harf, rakam ve özel karakter içermelidir. Parolalar doksan günde bir değiştirilmelidir. Son beş parola tekrar kullanılamaz. Üç başarısız giriş denemesinden sonra hesap otuz dakika süreyle kilitlenir.
+
+Madde 5 - Olay Müdahale
+Bilgi güvenliği olayları derhal Bilgi Güvenliği Ekibine raporlanmalıdır. Ekip olayı dört saat içinde sınıflandırır ve müdahale planını devreye alır. Kritik olaylarda yönetim kuruluna bilgilendirme yapılır. Tüm olaylar olay yönetim sisteminde kayıt altına alınır.

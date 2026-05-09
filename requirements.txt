@@ -1,0 +1,39 @@
+# Veritabanı
+psycopg2-binary==2.9.9
+asyncpg>=0.29.0
+sqlalchemy==2.0.25
+
+# RAG Pipeline
+langchain==0.3.7
+langchain-community==0.3.7
+langchain-ollama==0.2.2
+chromadb==0.5.23
+sentence-transformers==3.3.1
+
+# Benchmark & Monitoring
+locust==2.32.3
+psutil==6.1.0
+GPUtil==1.4.0
+pynvml==11.5.3
+
+# Veri İşleme & Analiz
+pandas==2.2.3
+numpy>=1.26.4
+scipy==1.14.1
+
+# Görselleştirme
+matplotlib==3.9.3
+seaborn==0.13.2
+plotly==5.24.1
+
+# NLP Metrikleri
+rouge-score==0.1.2
+nltk==3.9.1
+scikit-learn==1.5.2
+bert-score>=0.3.13
+
+# Yardımcı
+python-dotenv==1.0.1
+tqdm==4.67.1
+rich==13.9.4
+pyyaml==6.0.2

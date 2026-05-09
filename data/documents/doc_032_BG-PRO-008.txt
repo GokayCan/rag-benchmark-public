@@ -1,0 +1,19 @@
+Başlık: Kimlik ve Erisim Yonetimi
+Kategori: bilgi_guvenligi
+Kaynak: BG-PRO-008
+---
+
+Madde 1 - Amac
+Bu dokuman Kimlik ve Erisim Yonetimi kapsaminda uygulanacak surec ve sorumluluklari tanimlar.
+
+Madde 2 - Onay ve Uygulama
+Kimlik ve Erisim Yonetimi kapsamindaki talepler en gec 4 saat icinde onaylanir. Uygulama kayitlari merkezi surec yonetim sisteminde tutulur.
+
+Madde 3 - Gozden Gecirme
+Surec performansi 75 gunde bir gozden gecirilir. Gerekli guncellemeler ilgili birim yoneticisi tarafindan yururluge alinir.
+
+Madde 4 - Saklama ve Uyum
+Kimlik ve Erisim Yonetimi kapsaminda uretilen kayitlar en az 30 ay saklanir. Uyum bulgulari ceyrek donem raporlarinda ust yonetime sunulur.
+
+Madde 5 - Egitim ve Iletisim
+Surecte gorevli personele yilda en az 6 saat egitim verilir. Guncel prosedur degisiklikleri duyuru kanallari uzerinden paylasilir.

@@ -1,0 +1,19 @@
+Başlık: Uzaktan Çalışma Politikası
+Kategori: insan_kaynaklari
+Kaynak: IK-POL-004
+---
+
+Madde 1 - Amaç ve Kapsam
+Bu politika, şirket çalışanlarının uzaktan çalışma koşullarını, hak ve sorumluluklarını düzenler. Hibrit çalışma modeli kapsamında haftada en fazla üç gün uzaktan çalışma yapılabilir.
+
+Madde 2 - Uygunluk Kriterleri
+Uzaktan çalışma hakkından yararlanabilmek için çalışanın en az altı aylık kıdeme sahip olması, son performans değerlendirmesinde en az üç puan almış olması ve görev tanımının uzaktan çalışmaya uygun olması gerekir. Üretim, güvenlik ve saha operasyonları pozisyonları uzaktan çalışma kapsamı dışındadır.
+
+Madde 3 - Teknik Gereksinimler
+Çalışan en az yirmi beş megabit bant genişliğine sahip internet bağlantısı sağlamakla yükümlüdür. Şirket tarafından sağlanan VPN bağlantısı zorunlu olarak kullanılmalıdır. İş bilgisayarının şirket dışına çıkarılması için İT departmanından izin alınması gerekir.
+
+Madde 4 - Çalışma Saatleri ve Erişilebilirlik
+Uzaktan çalışma günlerinde mesai saatleri dokuz ile on sekiz arasındadır. Çalışan bu saatler içinde anlık mesajlaşma ve e-posta yoluyla erişilebilir durumda olmalıdır. Günlük en az bir adet ekip toplantısına katılım zorunludur.
+
+Madde 5 - Bilgi Güvenliği
+Uzaktan çalışma sırasında şirket verilerine yalnızca şifreli bağlantı üzerinden erişilmelidir. Ekran paylaşımı yapılan toplantılarda gizli bilgilerin görünmemesine dikkat edilmelidir. Kişisel cihazlar üzerinde şirket verisi saklanması yasaktır.

@@ -1,0 +1,19 @@
+Başlık: Ağ Güvenliği Prosedürü
+Kategori: bilgi_guvenligi
+Kaynak: BG-PRO-002
+---
+
+Madde 1 - Amaç
+Bu prosedür, kurumsal ağ altyapısının güvenliğini sağlamak için uygulanacak kontrolleri ve süreçleri tanımlar.
+
+Madde 2 - Ağ Segmentasyonu
+Kurumsal ağ üç ana segmente ayrılmıştır. Üretim ağı kritik iş uygulamalarını barındırır. Ofis ağı çalışan bilgisayarlarını kapsar. DMZ bölgesi dışarıya açık servisleri içerir. Segmentler arası trafik güvenlik duvarı kuralları ile kontrol edilir.
+
+Madde 3 - Güvenlik Duvarı Kuralları
+Varsayılan kural olarak tüm trafik engellenir. Yalnızca onaylanmış servisler için spesifik kurallar tanımlanır. Kural değişiklikleri değişiklik yönetimi sürecine tabidir ve en az iki yetkili onayı gerektirir. Kurallar aylık olarak gözden geçirilir.
+
+Madde 4 - Sızma Testi
+Yılda iki kez harici firma tarafından sızma testi gerçekleştirilir. Test sonuçları risk seviyelerine göre sınıflandırılır. Kritik ve yüksek seviyeli bulgular otuz gün içinde giderilmelidir. Orta seviye bulgular altmış gün içinde giderilmelidir.
+
+Madde 5 - VPN Kullanımı
+Kurumsal ağa uzaktan erişim yalnızca VPN üzerinden yapılabilir. VPN bağlantısı için çok faktörlü kimlik doğrulama zorunludur. VPN oturumları sekiz saat sonra otomatik olarak sonlandırılır. Eşzamanlı VPN bağlantısı kullanıcı başına bir ile sınırlıdır.

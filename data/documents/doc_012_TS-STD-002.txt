@@ -1,0 +1,19 @@
+Başlık: Veritabanı Yönetimi Standardı
+Kategori: teknik_standartlar
+Kaynak: TS-STD-002
+---
+
+Madde 1 - Amaç
+Bu standart, kurumsal veritabanı sistemlerinin tasarımı, yönetimi ve bakımına ilişkin kuralları belirler.
+
+Madde 2 - Veritabanı Tasarımı
+İlişkisel veritabanları en az üçüncü normal forma uygun tasarlanır. Tablo ve sütun isimlendirmesinde snake_case notasyonu kullanılır. Her tablo birincil anahtara sahip olmalıdır. Yabancı anahtar kısıtlamaları tanımlanmalıdır. İndeksler sorgu performans analizi sonucunda oluşturulur.
+
+Madde 3 - Performans Yönetimi
+Yavaş sorgu günlüğü etkinleştirilir. İki saniyeyi aşan sorgular analiz edilir. İndeks kullanım istatistikleri haftalık olarak gözden geçirilir. Veritabanı boyutu aylık olarak raporlanır. Tablo istatistikleri otomatik olarak günlük güncellenir.
+
+Madde 4 - Güvenlik
+Veritabanı kullanıcıları en az yetki ilkesine göre oluşturulur. Uygulama hesapları yalnızca DML işlemlerine yetkilidir. DDL işlemleri yalnızca veritabanı yöneticisi tarafından gerçekleştirilir. Tüm bağlantılar SSL/TLS şifrelemesi ile korunur.
+
+Madde 5 - Bakım
+Otomatik vakum işlemi günlük olarak çalıştırılır. İndeks yeniden oluşturma işlemi haftalık olarak yapılır. Veritabanı sağlık kontrolleri günlük olarak gerçekleştirilir. Disk kullanım oranı yüzde seksen eşiğini aştığında uyarı oluşturulur.

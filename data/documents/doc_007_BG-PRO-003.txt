@@ -1,0 +1,19 @@
+Başlık: Veri Yedekleme ve Kurtarma Prosedürü
+Kategori: bilgi_guvenligi
+Kaynak: BG-PRO-003
+---
+
+Madde 1 - Amaç
+Bu prosedür, kurumsal verilerin düzenli olarak yedeklenmesi ve olası felaket senaryolarında kurtarılması süreçlerini tanımlar. İş sürekliliği planının kritik bir bileşenidir.
+
+Madde 2 - Yedekleme Stratejisi
+Üç katmanlı yedekleme stratejisi uygulanır. Günlük artımlı yedekleme her gece saat iki ile dört arasında gerçekleştirilir. Haftalık tam yedekleme Pazar günleri saat bir ile beş arasında alınır. Aylık arşiv yedeklemesi her ayın ilk Pazar günü yapılır ve bir yıl süreyle saklanır.
+
+Madde 3 - Yedek Depolama
+Yedekler şifreli olarak üç farklı lokasyonda saklanır. Birincil kopya ana veri merkezinde tutulur. İkincil kopya felaket kurtarma merkezinde bulunur. Üçüncül kopya bulut ortamında şifreli olarak depolanır. Yedekler AES-256 şifreleme algoritması ile korunur.
+
+Madde 4 - Kurtarma Hedefleri
+Kurtarma Noktası Hedefi dört saat olarak belirlenmiştir. Bu, en fazla dört saatlik veri kaybının kabul edilebilir olduğu anlamına gelir. Kurtarma Süresi Hedefi sekiz saat olarak belirlenmiştir. Kritik sistemlerin sekiz saat içinde devreye alınması hedeflenir.
+
+Madde 5 - Test ve Doğrulama
+Yedek kurtarma testleri üç ayda bir gerçekleştirilir. Test sonuçları dokümante edilir ve yönetime raporlanır. Başarısız testler kök neden analizi ile incelenir ve düzeltici aksiyonlar uygulanır.

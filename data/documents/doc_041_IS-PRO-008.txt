@@ -1,0 +1,19 @@
+Başlık: Talep Yonetimi Sureci
+Kategori: is_surecleri
+Kaynak: IS-PRO-008
+---
+
+Madde 1 - Amac
+Bu dokuman Talep Yonetimi Sureci kapsaminda uygulanacak surec ve sorumluluklari tanimlar.
+
+Madde 2 - Onay ve Uygulama
+Talep Yonetimi Sureci kapsamindaki talepler en gec 4 saat icinde onaylanir. Uygulama kayitlari merkezi surec yonetim sisteminde tutulur.
+
+Madde 3 - Gozden Gecirme
+Surec performansi 75 gunde bir gozden gecirilir. Gerekli guncellemeler ilgili birim yoneticisi tarafindan yururluge alinir.
+
+Madde 4 - Saklama ve Uyum
+Talep Yonetimi Sureci kapsaminda uretilen kayitlar en az 30 ay saklanir. Uyum bulgulari ceyrek donem raporlarinda ust yonetime sunulur.
+
+Madde 5 - Egitim ve Iletisim
+Surecte gorevli personele yilda en az 6 saat egitim verilir. Guncel prosedur degisiklikleri duyuru kanallari uzerinden paylasilir.

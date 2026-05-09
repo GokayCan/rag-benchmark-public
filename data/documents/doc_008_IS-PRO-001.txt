@@ -1,0 +1,19 @@
+Başlık: Satın Alma Süreç Prosedürü
+Kategori: is_surecleri
+Kaynak: IS-PRO-001
+---
+
+Madde 1 - Amaç
+Bu prosedür, şirketin mal ve hizmet satın alma süreçlerinin standartlaştırılması, şeffaflığın sağlanması ve maliyet etkinliğinin artırılması amacıyla hazırlanmıştır.
+
+Madde 2 - Satın Alma Limitleri
+On bin Türk Lirasına kadar olan alımlar birim yöneticisi onayı ile gerçekleştirilir. On bin ile yüz bin Türk Lirası arasındaki alımlar direktör onayı gerektirir. Yüz bin Türk Lirasını aşan alımlar genel müdür onayına tabidir. Beş yüz bin Türk Lirasını aşan alımlar yönetim kurulu kararı gerektirir.
+
+Madde 3 - Tedarikçi Seçimi
+Yüz bin Türk Lirasını aşan alımlarda en az üç tedarikçiden teklif alınması zorunludur. Teklifler fiyat, kalite, teslimat süresi ve referanslar bazında değerlendirilir. Değerlendirme puanlama matrisi kullanılarak yapılır. En yüksek puanı alan tedarikçi ile sözleşme imzalanır.
+
+Madde 4 - Sipariş ve Teslimat
+Onaylanan satın alma talepleri Satın Alma Sipariş Formu ile tedarikçiye iletilir. Teslimat sırasında malzeme kontrol formu doldurulur. Uygunsuzluk tespit edilmesi halinde malzeme reddedilir ve tedarikçiye bildirim yapılır. Kabul edilen malzemeler depo girişi yapılarak envanter sistemine kaydedilir.
+
+Madde 5 - Ödeme Süreci
+Fatura, teslimat belgesi ve sipariş formu karşılaştırılarak üçlü eşleştirme yapılır. Eşleştirme başarılı ise ödeme emri oluşturulur. Standart ödeme vadesi otuz gündür. Erken ödeme iskontosu uygulanması halinde finans müdürü onayı gerekir.

@@ -1,0 +1,19 @@
+Başlık: Yazılım Geliştirme Yaşam Döngüsü Standardı
+Kategori: teknik_standartlar
+Kaynak: TS-STD-001
+---
+
+Madde 1 - Amaç
+Bu standart, yazılım geliştirme projelerinde izlenecek yaşam döngüsü süreçlerini tanımlar. Tüm yazılım projeleri bu standarda uygun olarak yürütülür.
+
+Madde 2 - Geliştirme Metodolojisi
+Üç aydan kısa projeler için Scrum metodolojisi uygulanır. Sprint süresi iki hafta olarak belirlenmiştir. Üç aydan uzun projeler için SAFe çerçevesi kullanılır. Program artışları on haftalık döngülerle planlanır. Tüm projelerde sürekli entegrasyon ve sürekli dağıtım uygulanır.
+
+Madde 3 - Kod Kalitesi
+Kod incelemesi her birleştirme isteği için zorunludur. En az bir kıdemli geliştirici onayı gerekir. Birim test kapsama oranı en az yüzde seksen olmalıdır. Statik kod analizi SonarQube ile yapılır. Kritik ve yüksek seviyeli kod kokuları birleştirme öncesinde giderilmelidir.
+
+Madde 4 - Sürüm Yönetimi
+Anlamsal sürümleme kullanılır. Ana sürüm geriye uyumsuz değişikliklerde artırılır. Alt sürüm geriye uyumlu yeni özellikler eklenmesinde artırılır. Yama sürümü hata düzeltmelerinde artırılır. Her sürüm için değişiklik günlüğü tutulur.
+
+Madde 5 - Dokümantasyon
+API dokümantasyonu OpenAPI spesifikasyonunda hazırlanır. Mimari kararlar ADR formatında kayıt altına alınır. Kullanıcı kılavuzları her sürüm ile birlikte güncellenir. Teknik borç düzenli olarak takip edilir ve her çeyrek dönemde azaltma planı oluşturulur.

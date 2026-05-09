@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+env/
+venv/
+.env
+.env.*
+!.env.example
+.venv/
+
+# Benchmark outputs
+results/
+logs/
+
+# Database and vector data
+data/chromadb/
+*.db
+*.sqlite
+
+# Claude Code worktree/internal files
+.claude/
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.user
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

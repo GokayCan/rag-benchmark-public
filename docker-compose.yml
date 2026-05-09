@@ -1,0 +1,24 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: rag_benchmark_postgres
+    environment:
+      POSTGRES_DB: benchmark_db
+      POSTGRES_USER: benchmark_user
+      POSTGRES_PASSWORD: benchmark_pass_2024
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./config/init.sql:/docker-entrypoint-initdb.d/init.sql
+    command: >
+      postgres
+        -c shared_buffers=256MB
+        -c effective_cache_size=1GB
+        -c work_mem=64MB
+        -c maintenance_work_mem=128MB
+        -c default_text_search_config=pg_catalog.turkish
+    restart: unless-stopped
+
+volumes:
+  postgres_data:

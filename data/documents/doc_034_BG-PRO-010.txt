@@ -1,0 +1,19 @@
+Başlık: Bulut Guvenligi Kontrol Proseduru
+Kategori: bilgi_guvenligi
+Kaynak: BG-PRO-010
+---
+
+Madde 1 - Amac
+Bu dokuman Bulut Guvenligi Kontrol Proseduru kapsaminda uygulanacak surec ve sorumluluklari tanimlar.
+
+Madde 2 - Onay ve Uygulama
+Bulut Guvenligi Kontrol Proseduru kapsamindaki talepler en gec 8 saat icinde onaylanir. Uygulama kayitlari merkezi surec yonetim sisteminde tutulur.
+
+Madde 3 - Gozden Gecirme
+Surec performansi 30 gunde bir gozden gecirilir. Gerekli guncellemeler ilgili birim yoneticisi tarafindan yururluge alinir.
+
+Madde 4 - Saklama ve Uyum
+Bulut Guvenligi Kontrol Proseduru kapsaminda uretilen kayitlar en az 12 ay saklanir. Uyum bulgulari ceyrek donem raporlarinda ust yonetime sunulur.
+
+Madde 5 - Egitim ve Iletisim
+Surecte gorevli personele yilda en az 10 saat egitim verilir. Guncel prosedur degisiklikleri duyuru kanallari uzerinden paylasilir.

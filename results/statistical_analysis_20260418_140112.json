@@ -1,0 +1,222 @@
+{
+  "response_times": {
+    "metric": "Yanıt Süresi (ms)",
+    "system_a": {
+      "mean": 29.091423531108735,
+      "std": 20.730311889982293,
+      "median": 16.919728500002975,
+      "p5": 13.36694699997679,
+      "p95": 67.64968118000401,
+      "ci_95": [
+        22.863348354567393,
+        35.31949870765008
+      ],
+      "bootstrap_ci_95": [
+        23.355624588106878,
+        35.30175355699872
+      ],
+      "n": 45
+    },
+    "system_b": {
+      "mean": 5267.871766804442,
+      "std": 4942.878766571474,
+      "median": 2973.7371174999703,
+      "p5": 505.17926899999566,
+      "p95": 13855.440865600001,
+      "ci_95": [
+        3782.8665864620552,
+        6752.876947146829
+      ],
+      "bootstrap_ci_95": [
+        3881.223055381994,
+        6732.84903036422
+      ],
+      "n": 45
+    },
+    "statistical_test": {
+      "u_statistic": 0.0,
+      "p_value": 3.1736851103720565e-16,
+      "significant": true,
+      "significance_level": "***",
+      "test_name": "Mann-Whitney U"
+    },
+    "effect_size": {
+      "d": -1.498861170707821,
+      "abs_d": 1.498861170707821,
+      "magnitude": "large",
+      "interpretation": "Büyük etki"
+    },
+    "normality": {
+      "system_a_normal": false,
+      "system_b_normal": false
+    },
+    "winner": "Sistem A (FTS)",
+    "mean_difference": -5238.7803432733335,
+    "mean_difference_percent": -99.44775756094846
+  },
+  "throughput": {
+    "metric": "Verim (sorgu/sn)",
+    "system_a": {
+      "mean": 466.36603315448076,
+      "std": 238.23010913984547,
+      "median": 544.859360902005,
+      "p5": 72.39093095980458,
+      "p95": 705.6240992298877,
+      "ci_95": [
+        394.79378489729964,
+        537.9382814116618
+      ],
+      "bootstrap_ci_95": [
+        395.0670680370778,
+        533.7621784570936
+      ],
+      "n": 45
+    },
+    "system_b": {
+      "mean": 2.974334790251244,
+      "std": 0.5822298191661125,
+      "median": 3.177078693805607,
+      "p5": 1.94769432050607,
+      "p95": 3.542600051006404,
+      "ci_95": [
+        2.7994135877611392,
+        3.1492559927413484
+      ],
+      "bootstrap_ci_95": [
+        2.797032192998885,
+        3.1360120401833464
+      ],
+      "n": 45
+    },
+    "statistical_test": {
+      "u_statistic": 2025.0,
+      "p_value": 3.1736851103720565e-16,
+      "significant": true,
+      "significance_level": "***",
+      "test_name": "Mann-Whitney U"
+    },
+    "effect_size": {
+      "d": 2.7508398066113577,
+      "abs_d": 2.7508398066113577,
+      "magnitude": "large",
+      "interpretation": "Büyük etki"
+    },
+    "normality": {
+      "system_a_normal": false,
+      "system_b_normal": false
+    },
+    "winner": "Sistem A (FTS)",
+    "mean_difference": 463.3916983642295,
+    "mean_difference_percent": 15579.675155703859
+  },
+  "quality_scores": {
+    "metric": "Kalite Skoru",
+    "system_a": {
+      "mean": 0.461563254128935,
+      "std": 0.1671698516243677,
+      "median": 0.5228451952913662,
+      "p5": 0.13335043589282386,
+      "p95": 0.5688589997753231,
+      "ci_95": [
+        0.411339870675117,
+        0.511786637582753
+      ],
+      "bootstrap_ci_95": [
+        0.4104538710214673,
+        0.5080523663895055
+      ],
+      "n": 45
+    },
+    "system_b": {
+      "mean": 0.30843619223100943,
+      "std": 0.04415606344446483,
+      "median": 0.32639861171182405,
+      "p5": 0.22192146215501232,
+      "p95": 0.3418361836279617,
+      "ci_95": [
+        0.2951702421530875,
+        0.32170214230893135
+      ],
+      "bootstrap_ci_95": [
+        0.2950005624400113,
+        0.32060953518085383
+      ],
+      "n": 45
+    },
+    "statistical_test": {
+      "u_statistic": 1620.0,
+      "p_value": 9.082092691130148e-07,
+      "significant": true,
+      "significance_level": "***",
+      "test_name": "Mann-Whitney U"
+    },
+    "effect_size": {
+      "d": 1.2524601355505585,
+      "abs_d": 1.2524601355505585,
+      "magnitude": "large",
+      "interpretation": "Büyük etki"
+    },
+    "normality": {
+      "system_a_normal": false,
+      "system_b_normal": false
+    },
+    "winner": "Sistem A (FTS)",
+    "mean_difference": 0.15312706189792558,
+    "mean_difference_percent": 49.64626906794324
+  },
+  "rouge_l_scores": {
+    "metric": "ROUGE-L",
+    "system_a": {
+      "mean": 0.32202236644871945,
+      "std": 0.10999272943365758,
+      "median": 0.36298173705352554,
+      "p5": 0.10613699604883393,
+      "p95": 0.3929198881419852,
+      "ci_95": [
+        0.2889768921972283,
+        0.35506784070021064
+      ],
+      "bootstrap_ci_95": [
+        0.28840160678167776,
+        0.3526199370518482
+      ],
+      "n": 45
+    },
+    "system_b": {
+      "mean": 0.16411024366179885,
+      "std": 0.02571173632010508,
+      "median": 0.1734653660444984,
+      "p5": 0.11706730226433087,
+      "p95": 0.18722687497763094,
+      "ci_95": [
+        0.15638558290556556,
+        0.17183490441803215
+      ],
+      "bootstrap_ci_95": [
+        0.15632365749329086,
+        0.17124400275170906
+      ],
+      "n": 45
+    },
+    "statistical_test": {
+      "u_statistic": 1629.0,
+      "p_value": 6.248965503377326e-07,
+      "significant": true,
+      "significance_level": "***",
+      "test_name": "Mann-Whitney U"
+    },
+    "effect_size": {
+      "d": 1.9770322104202585,
+      "abs_d": 1.9770322104202585,
+      "magnitude": "large",
+      "interpretation": "Büyük etki"
+    },
+    "normality": {
+      "system_a_normal": false,
+      "system_b_normal": false
+    },
+    "winner": "Sistem A (FTS)",
+    "mean_difference": 0.1579121227869206,
+    "mean_difference_percent": 96.22319683611497
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "fts": {
+    "system": "FTS (PostgreSQL)",
+    "hardware": "PostgreSQL Sunucusu (4 vCPU, 16GB RAM)",
+    "annual_costs_usd": {
+      "amortization": 600.0,
+      "electricity": 83.7,
+      "maintenance": 450.0,
+      "total": 1133.7
+    },
+    "queries_per_year": 6715670877,
+    "cost_per_query_usd": 0.0,
+    "cost_per_1000_queries_usd": 0.0002,
+    "cost_per_1000_queries_try": 0.01,
+    "queries_per_second": 466.3660331544808
+  },
+  "rag": {
+    "system": "RAG (Yerel LLM - Ollama)",
+    "hardware": "GPU Sunucusu (8 vCPU, 32GB RAM, RTX 3090)",
+    "model_license_annual_usd": 0.0,
+    "annual_costs_usd": {
+      "amortization": 1833.33,
+      "electricity": 215.23,
+      "maintenance": 1100.0,
+      "model_license": 0.0,
+      "total": 3148.57
+    },
+    "queries_per_year": 42830421,
+    "cost_per_query_usd": 7.4e-05,
+    "cost_per_1000_queries_usd": 0.0735,
+    "cost_per_1000_queries_try": 2.39,
+    "queries_per_second": 2.974334790251244
+  },
+  "comparison": {
+    "cheaper_system": "FTS",
+    "cost_ratio_rag_to_fts": 367.5,
+    "fts_cost_per_1000_usd": 0.0002,
+    "rag_cost_per_1000_usd": 0.0735,
+    "fts_annual_total_usd": 1133.7,
+    "rag_annual_total_usd": 3148.57,
+    "annual_cost_difference_usd": 2014.87,
+    "fts_cost_effectiveness": 2307.8163,
+    "rag_cost_effectiveness": 4.1964,
+    "interpretation": "RAG sistemi FTS'e göre 367.5x daha pahalıdır. Ayrıca FTS kalite skoru RAG'e göre %33 daha yüksektir."
+  },
+  "source": "benchmark_results",
+  "fts_avg_qps": 466.366,
+  "rag_avg_qps": 2.974
+}

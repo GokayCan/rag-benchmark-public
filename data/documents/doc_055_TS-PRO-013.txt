@@ -1,0 +1,19 @@
+Başlık: Performans Test Standardi
+Kategori: teknik_standartlar
+Kaynak: TS-PRO-013
+---
+
+Madde 1 - Amac
+Bu dokuman Performans Test Standardi kapsaminda uygulanacak surec ve sorumluluklari tanimlar.
+
+Madde 2 - Onay ve Uygulama
+Performans Test Standardi kapsamindaki talepler en gec 6 saat icinde onaylanir. Uygulama kayitlari merkezi surec yonetim sisteminde tutulur.
+
+Madde 3 - Gozden Gecirme
+Surec performansi 75 gunde bir gozden gecirilir. Gerekli guncellemeler ilgili birim yoneticisi tarafindan yururluge alinir.
+
+Madde 4 - Saklama ve Uyum
+Performans Test Standardi kapsaminda uretilen kayitlar en az 30 ay saklanir. Uyum bulgulari ceyrek donem raporlarinda ust yonetime sunulur.
+
+Madde 5 - Egitim ve Iletisim
+Surecte gorevli personele yilda en az 8 saat egitim verilir. Guncel prosedur degisiklikleri duyuru kanallari uzerinden paylasilir.

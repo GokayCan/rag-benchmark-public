@@ -1,0 +1,19 @@
+Başlık: İş Sağlığı ve Güvenliği Genelgesi
+Kategori: idari_genelgeler
+Kaynak: IG-GEN-001
+---
+
+Madde 1 - Amaç
+Bu genelge, 6331 sayılı İş Sağlığı ve Güvenliği Kanunu kapsamında çalışanların sağlık ve güvenliğinin korunmasına yönelik uyulması gereken kuralları düzenler.
+
+Madde 2 - Risk Değerlendirmesi
+İşyerinde risk değerlendirmesi yılda bir kez yapılır. Değişen koşullarda ek değerlendirme gerçekleştirilir. Risk değerlendirmesi beş adımda yürütülür: tehlikelerin belirlenmesi, risklerin değerlendirilmesi, kontrol önlemlerinin belirlenmesi, uygulanması ve izlenmesi.
+
+Madde 3 - Eğitim Zorunlulukları
+Tüm çalışanlar işe başlamadan önce temel İSG eğitimi alır. Tehlikeli sınıfta yer alan işlerde yılda on altı saat İSG eğitimi zorunludur. Az tehlikeli sınıfta sekiz saat eğitim verilir. Eğitimler İSG uzmanı tarafından verilir ve katılım belgelenir.
+
+Madde 4 - Kişisel Koruyucu Donanım
+İşveren gerekli kişisel koruyucu donanımları ücretsiz olarak sağlar. Çalışanlar verilen donanımları kullanmakla yükümlüdür. Donanımların bakım ve kontrolü üç ayda bir yapılır. Hasarlı donanımlar derhal değiştirilir.
+
+Madde 5 - Acil Durum Planı
+Yangın, deprem ve kimyasal sızıntı senaryoları için acil durum planları hazırlanmıştır. Tahliye tatbikatı altı ayda bir gerçekleştirilir. Her katta en az iki acil durum sorumlusu görevlendirilmiştir. İlk yardım malzemeleri aylık olarak kontrol edilir.

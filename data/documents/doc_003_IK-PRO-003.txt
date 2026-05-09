@@ -1,0 +1,19 @@
+Başlık: İşe Alım ve Oryantasyon Prosedürü
+Kategori: insan_kaynaklari
+Kaynak: IK-PRO-003
+---
+
+Madde 1 - Amaç
+Bu prosedür, şirketin personel ihtiyacının belirlenmesinden işe alım sürecinin tamamlanmasına ve yeni çalışanın oryantasyonuna kadar olan tüm aşamaları düzenler.
+
+Madde 2 - Personel Talebi
+Birim yöneticisi personel ihtiyacını İK Talep Formu ile bildirir. Formda pozisyonun gereklilikleri, aranan nitelikler ve bütçe onayı yer alır. Talep üst yönetim onayından geçtikten sonra İK departmanı süreci başlatır.
+
+Madde 3 - Aday Değerlendirme
+Adaylar üç aşamalı bir süreçten geçer. Birinci aşamada özgeçmiş taraması yapılır. İkinci aşamada teknik mülakat gerçekleştirilir. Üçüncü aşamada yetkinlik bazlı mülakat ve referans kontrolü yapılır. Teknik mülakatlar ilgili birim yöneticisi tarafından yürütülür.
+
+Madde 4 - Oryantasyon Programı
+Yeni çalışanlar için iki haftalık oryantasyon programı uygulanır. İlk hafta genel şirket tanıtımı, İK süreçleri ve bilgi güvenliği eğitimlerini kapsar. İkinci hafta birime özgü iş süreçleri eğitimi ve mentor eşleştirmesi yapılır. Oryantasyon sonunda değerlendirme sınavı uygulanır.
+
+Madde 5 - Deneme Süresi
+Deneme süresi iki ay olarak belirlenmiştir. Bu süre içinde çalışanın performansı haftalık olarak değerlendirilir. Deneme süresi sonunda başarılı bulunan çalışanların kadro ataması yapılır.

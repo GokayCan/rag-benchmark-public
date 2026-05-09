@@ -1,0 +1,59 @@
+# ============================================
+# RAG vs FTS Benchmark Konfigürasyonu
+# ============================================
+
+# PostgreSQL Bağlantı Ayarları
+database:
+  host: localhost
+  port: 5432
+  name: benchmark_db
+  user: benchmark_user
+  password: benchmark_pass_2024
+
+# Ollama LLM Ayarları
+ollama:
+  base_url: http://localhost:11434
+  model: llama3.1:8b-instruct-q4_K_M   # 16GB VRAM için ideal
+  embedding_model: nomic-embed-text     # Türkçe desteği iyi, hafif
+  temperature: 0.1                       # Tutarlı yanıtlar için düşük
+  num_ctx: 4096                          # Kontekst penceresi
+  top_p: 0.9
+
+# ChromaDB Ayarları
+chromadb:
+  persist_directory: ./data/chromadb
+  collection_name: kurumsal_docs
+  distance_function: cosine
+
+# RAG Pipeline Ayarları
+rag:
+  chunk_size: 512                        # Token cinsinden chunk boyutu
+  chunk_overlap: 50                      # Chunk'lar arası örtüşme
+  top_k: 5                              # Geri getirilen döküman sayısı
+  search_type: similarity               # similarity | mmr
+
+# Benchmark Ayarları
+benchmark:
+  concurrent_users: [1, 5, 10, 25, 50]  # Test edilecek eşzamanlılık seviyeleri
+  queries_per_user: 20                   # Her kullanıcı başına sorgu sayısı
+  warmup_queries: 5                      # Isınma sorgusu (ölçüme dahil edilmez)
+  cooldown_seconds: 10                   # Testler arası bekleme süresi
+  repeat_count: 10                       # Her testin tekrar sayısı (istatistiksel güvenilirlik)
+  discard_first_repeat: true            # İlk tekrar ısınma sayılır, analize dahil edilmez
+
+# Ablasyon Çalışması Ayarları
+ablation:
+  enabled: false                         # True yapılırsa ablasyon çalışması başlatılır
+  chunk_sizes: [256, 512, 1024]          # Test edilecek chunk boyutları
+  top_k_values: [3, 5, 10]              # Test edilecek top-k değerleri
+  search_types: [similarity, mmr]       # Test edilecek arama türleri
+
+# Metrik Toplama Aralığı
+monitoring:
+  sample_interval_ms: 100               # Her 100ms'de bir kaynak ölçümü
+
+# Sonuç Dosyaları
+output:
+  results_dir: ./results
+  logs_dir: ./logs
+  figures_dir: ./results/figures

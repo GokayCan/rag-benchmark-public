@@ -1,0 +1,19 @@
+Başlık: Yıllık İzin Kullanım Yönetmeliği
+Kategori: insan_kaynaklari
+Kaynak: IK-YON-001
+---
+
+Madde 1 - Amaç ve Kapsam
+Bu yönetmelik, şirket bünyesinde çalışan tüm personelin yıllık ücretli izin haklarının kullanımına ilişkin usul ve esasları düzenler. 4857 sayılı İş Kanunu'nun 53-60. maddeleri çerçevesinde hazırlanmıştır.
+
+Madde 2 - İzin Süreleri
+Hizmet süresi bir yıldan beş yıla kadar olan çalışanlara yılda on dört gün izin verilir. Beş yıldan fazla on beş yıldan az hizmet süresi olan çalışanlara yılda yirmi gün izin verilir. On beş yıl ve daha fazla hizmet süresi olan çalışanlara yılda yirmi altı gün izin verilir. Yer altı işlerinde çalışanlar için bu süreler dört gün artırılarak uygulanır.
+
+Madde 3 - İzin Kullanım Esasları
+Yıllık izin hakkı devredilmez ve bir sonraki takvim yılına aktarılamaz. İzin kullanım talebinin en az on beş gün önceden yazılı olarak ilgili birim yöneticisine bildirilmesi zorunludur. Birim yöneticisi, iş yoğunluğunu değerlendirerek izin talebini onaylar veya erteleyebilir. Erteleme süresi altmış günü geçemez.
+
+Madde 4 - Mazeret İzinleri
+Evlenme halinde beş gün, birinci derece yakınların vefatında üç gün, eşin doğum yapması halinde beş gün mazeret izni verilir. Mazeret izinleri yıllık izinden düşülmez ve ücretli olarak kullandırılır.
+
+Madde 5 - İzin Onay Süreci
+Çalışan izin talebini İnsan Kaynakları Bilgi Sistemi üzerinden oluşturur. Talep sırasıyla birim yöneticisi, departman müdürü ve İK departmanı tarafından değerlendirilir. Onay süreci en geç beş iş günü içinde tamamlanır.

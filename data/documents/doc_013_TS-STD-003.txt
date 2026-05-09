@@ -1,0 +1,19 @@
+Başlık: Sistem Mimarisi ve Altyapı Standardı
+Kategori: teknik_standartlar
+Kaynak: TS-STD-003
+---
+
+Madde 1 - Amaç
+Bu standart, kurumsal bilgi teknolojileri altyapısının tasarımı ve yönetimine ilişkin ilkeleri belirler.
+
+Madde 2 - Mimari İlkeler
+Mikro hizmet mimarisi tercih edilir. Her hizmet bağımsız olarak dağıtılabilir ve ölçeklenebilir olmalıdır. Hizmetler arası iletişim REST API veya mesaj kuyrukları üzerinden sağlanır. Tek hata noktası oluşturulmaması için yedekli mimari tasarlanır.
+
+Madde 3 - Konteyner Yönetimi
+Tüm uygulamalar Docker konteynerleri içinde çalıştırılır. Kubernetes orkestrasyon platformu olarak kullanılır. Her ortam için ayrı ad alanı tanımlanır. Kaynak limitleri her konteyner için belirtilir. CPU limiti iki çekirdek, bellek limiti dört gigabayt varsayılan değerlerdir.
+
+Madde 4 - İzleme ve Günlükleme
+Merkezi günlükleme için ELK yığını kullanılır. Metrik toplama için Prometheus ve görselleştirme için Grafana kullanılır. Her hizmet sağlık kontrol uç noktası sunar. Uyarı kuralları servis seviyesi hedeflerine göre tanımlanır. Yanıt süresi iki saniyeyi aşan istekler uyarı tetikler.
+
+Madde 5 - Felaket Kurtarma
+İki coğrafi bölgede aktif-pasif yapıda veri merkezi bulunur. Otomatik yük devretme mekanizması yapılandırılır. Yük devretme süresi en fazla beş dakikadır. Felaket kurtarma tatbikatı yılda iki kez gerçekleştirilir.

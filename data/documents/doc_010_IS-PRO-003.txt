@@ -1,0 +1,19 @@
+Başlık: Proje Yönetimi Çerçeve Prosedürü
+Kategori: is_surecleri
+Kaynak: IS-PRO-003
+---
+
+Madde 1 - Amaç
+Bu prosedür, şirket bünyesinde yürütülen tüm projelerin standart bir çerçevede yönetilmesini sağlar. PMBOK kılavuzu ve Çevik metodolojiler referans alınmıştır.
+
+Madde 2 - Proje Başlatma
+Proje önerisi iş gerekçesi dokümanı ile sunulur. Doküman projenin beklenen faydalarını, maliyetini, süresini ve risklerini içerir. Proje Değerlendirme Komitesi öneriyi yirmi iş günü içinde karara bağlar. Onaylanan projeler için proje yöneticisi atanır.
+
+Madde 3 - Proje Planlama
+Proje yöneticisi otuz gün içinde proje planını hazırlar. Plan iş kırılım yapısı, zaman çizelgesi, kaynak planı, risk planı ve iletişim planını içerir. Plan proje sponsoru tarafından onaylanır. Onay sonrası proje kaynak tahsisi yapılır.
+
+Madde 4 - Proje İzleme
+Haftalık ilerleme raporları proje yöneticisi tarafından hazırlanır. Aylık durum toplantıları proje sponsoru katılımıyla gerçekleştirilir. Proje bütçesinde yüzde on sapma uyarı eşiğidir. Yüzde yirmi sapma proje değerlendirme toplantısı tetikler.
+
+Madde 5 - Proje Kapatma
+Proje çıktıları kabul testlerinden geçirilir. Müşteri veya iç paydaş kabul onayı alınır. Proje kapanış raporu hazırlanır. Alınan dersler dokümante edilir ve bilgi tabanına eklenir. Proje ekibi performans değerlendirmesi yapılır.
